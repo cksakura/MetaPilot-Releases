@@ -295,3 +295,11 @@ The Slurm `.err` file is usually empty, because the workflow log is in the resul
 | Two open-search jobs searched the same mzML | Rerun them one after another so `.mzBIN_calibrated` is written by one job |
 
 With a report, include the MetaPilot version, the parameter file, `resources-check` output, and the last 80 lines of the workflow log.
+
+## License
+
+Copyright © 2026 Quadram Institute Bioscience.
+
+- **Open-source license:** MetaPilot source code is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** (see [LICENSE](LICENSE)). Under AGPL-3.0, it is free to use, study, modify, and redistribute for academic and open-source purposes; derivative works distributed or offered over a network (e.g., SaaS/cloud platforms) must also be released under AGPL-3.0.
+- **Commercial license:** Organizations wishing to incorporate MetaPilot into proprietary software or offer commercial services without AGPL-3.0 copyleft obligations may obtain a separate commercial license from **Quadram Institute Bioscience** (contact: `kai.cheng@quadram.ac.uk`).
+- **Third-party software:** External tools orchestrated by MetaPilot (such as FragPipe/MSFragger, DIA-NN, pFind, Sage, MaxQuant, FlashLFQ, and DeepDetect) are governed by their own respective licenses. Included PRIDE `spectracluster` components (`uk.ac.ebi.pride.spectracluster`) retain their original Apache License 2.0 notices.
